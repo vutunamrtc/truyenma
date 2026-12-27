@@ -1,0 +1,53 @@
+﻿KỂ CHUYỆN MA
+Nhắn một câu, nhận lại video chuyện ma hoạt hình 2D: kịch bản, giọng đọc, nền rợn, hiệu ứng, phụ đề. Video ngang 1920x1080.
+Dùng được với Claude Code, Antigravity và Codex.
+
+
+BƯỚC 1. GIẢI NÉN
+Bấm chuột phải vào file zip, chọn "Extract All" (Giải nén tất cả). Đừng mở thẳng trong file zip.
+Nên để ở đường dẫn ngắn, ví dụ D:\ke-chuyen-ma
+
+BƯỚC 2. CÀI MỘT LẦN DUY NHẤT (cần mạng, tải khoảng 2 GB, nên trống 5 GB ổ đĩa)
+Windows 10/11 (64 bit): bấm đúp CAI-DAT-WINDOWS.bat, gõ Y rồi Enter, chờ hiện chữ XONG.
+   Nếu Windows báo "Windows protected your PC": bấm "More info" rồi "Run anyway".
+   Nếu Windows hỏi quyền cài đặt: bấm Yes.
+Mac chip M, macOS 14 trở lên: cài Homebrew từ https://brew.sh, mở Terminal, gõ  bash  và một dấu cách,
+   kéo file cai-dat/mac.sh vào cửa sổ Terminal, rồi Enter.
+Cài xong, máy tự dựng một video thử 17 giây ở  du-an/video-thu/renders/video-thu.mp4
+Mở được video đó, có hình và có tiếng, là máy đã sẵn sàng.
+
+BƯỚC 3. MỞ THƯ MỤC NÀY BẰNG CÔNG CỤ CỦA BẠN
+Tắt hẳn công cụ rồi mở lại, sau đó mở đúng thư mục vừa giải nén (thư mục chứa file hướng dẫn này):
+   Claude        : ứng dụng Claude trên máy tính, thẻ Code, chọn thư mục này
+   Antigravity   : Open Folder, chọn thư mục này
+   Codex         : mở thư mục này làm project
+Cần bản cài trên máy tính. Bản chat trên web hoặc điện thoại không dựng được video.
+
+BƯỚC 4. NHẮN MỘT CÂU, VÍ DỤ
+   Dùng skill ke-chuyen-ma, làm chuyện ma về người gác chắn tàu, dựng 60 giây đầu
+   Cho tôi 3 ý tưởng chuyện ma miền Tây
+   Viết kịch bản chuyện ma 10 phút, chưa cần dựng
+
+Agent dựng 60 giây đầu cho bạn duyệt trước, bạn ưng thì mới bảo làm cả tập.
+Khi công cụ xin phép chạy lệnh, đọc qua rồi cho phép.
+Video nằm trong  du-an/<tên truyện>/renders/
+
+
+SỬA THEO Ý MUỐN
+   - "Đổi sang giọng nữ miền Nam"        - "Đọc chậm lại"
+   - "Bỏ tiếng nhịp tim"                 - "Thêm tiếng mưa cả bài"
+   - "Đổi câu ở giây 12 thành ..."       - "Áo nhân vật chính màu đỏ"
+   - "Dùng giọng tôi tự thu"
+
+GẶP LỖI
+   - Agent không biết skill: gõ "Đọc file .agents/skills/ke-chuyen-ma/SKILL.md rồi làm theo".
+   - Thiếu công cụ: chạy lại file cài, nó chỉ cài phần còn thiếu.
+   - Codex báo không có quyền hoặc không có mạng: cho phép lệnh đó chạy ngoài sandbox khi nó hỏi.
+   - Lỗi khác: chép nguyên thông báo lỗi gửi cho agent.
+
+GỠ RA
+   Xóa thư mục này và thư mục .ke-chuyen-ma trong thư mục người dùng của bạn.
+
+BẢN QUYỀN
+   Chi tiết các phần kèm theo: .agents/skills/ke-chuyen-ma/LICENSES.md
+   Truyện trong phần ví dụ chỉ để tham khảo cách làm, đừng đăng lại làm truyện của mình.

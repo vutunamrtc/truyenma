@@ -1,0 +1,50 @@
+{
+ "title": "Bảy đồng xu",
+ "voice": "Đức Trí",
+ "tempo": 1.08,
+ "duration": 60,
+ "tail": 2.2,
+ "ambience": [
+  {
+   "type": "water"
+  },
+  {
+   "type": "night",
+   "to": "L10"
+  },
+  {
+   "type": "day",
+   "from": "L11",
+   "to": "L11"
+  },
+  {
+   "type": "night",
+   "from": "L12"
+  }
+ ],
+ "quiet": [
+  {
+   "from": "L09",
+   "to": "L10"
+  }
+ ],
+ "lines":[
+  {"id": "L01", "text": "Đò đêm thì đếm đồng xu, đừng đếm người.", "pause": 0.7, "sfx": [{"type": "coin", "at": 0.18, "repeat": 6, "every": 0.3, "gain": 0.45, "name": "count"}]},
+  {"id": "L02", "text": "Đêm đó, sáu người khách xuống đò.", "pause": 0.55, "sfx": [{"type": "splash", "at": 0}]},
+  {"id": "L03", "text": "Trong lon có bảy đồng xu.", "pause": 1.3, "sfx": [{"type": "coin", "at": 0.62, "name": "seventh"}, {"type": "boom", "at": 0.65}]},
+  {"id": "L04", "text": "Ông Sáu dặn tôi:", "pause": 0.25},
+  {"id": "L05", "text": "xu dư thì để trên ván mũi, đừng bỏ túi, đừng liệng xuống sông.", "pause": 0.75},
+  {"id": "L06", "text": "Tôi không nghe.", "pause": 0.5},
+  {"id": "L07", "text": "Tôi đem đồng xu đó trả lại cho khách.", "pause": 0.6, "sfx": [{"type": "coin", "at": 0.35, "gain": 0.35, "name": "take"}]},
+  {"id": "L08", "text": "Nó tự quay về trong lon. Ba lần.", "pause": 1.5, "sfx": [{"type": "coin", "at": [0.12, 0.5, 0.86], "name": "back"}, {"type": "boom", "at": 0.88}]},
+  {"id": "L09", "text": "Chuyện hôm nay: bảy đồng xu.", "pause": 0.6},
+  {"id": "L10", "text": "Trong chuyện có bốn điều dặn. Quý vị nghe cho kỹ điều thứ nhứt.", "pause": 1.0},
+  {"id": "L11", "text": "Tôi tên Tín, năm đó hai mươi hai tuổi, đi phụ đò cho ông Sáu Lành.", "pause": 0.6},
+  {"id": "L12", "text": "Bến Cây Gáo, sông rộng, nước xiết, ban đêm chỉ có một chiếc đò.", "pause": 0.8, "sfx": [{"type": "splash", "at": [0.3, 0.8]}]},
+  {"id": "L13", "text": "Ông Sáu chèo đò bốn chục năm. Ông có một cái tật:", "pause": 0.35},
+  {"id": "L14", "text": "đò của ông, mà lần nào xuống đò, ông cũng tự bỏ vô lon một đồng xu.", "pause": 1.0, "sfx": [{"type": "coin", "at": 0.8, "name": "drop"}]},
+  {"id": "L15", "text": "Tôi hỏi: ông trả tiền cho ai?", "pause": 0.8},
+  {"id": "L16", "text": "Ông Sáu nhìn cái chỗ trống ở mũi đò, rồi nói:", "pause": 0.7, "sfx": [{"type": "heartbeat", "at": 0, "until": ["L17", "+0.2"]}]},
+  {"id": "L17", "text": "Trả cho người ta biết là có tao.", "caption": "\"Trả cho người ta biết là có tao.\"", "pause": 2.2, "sfx": [{"type": "boom", "at": "+0.45", "name": "dent"}, {"type": "drip", "at": ["+1.15", "+1.6"]}]}
+ ]
+}
